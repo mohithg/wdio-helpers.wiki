@@ -1,11 +1,14 @@
-
 ## API
+
 <dl>
+<dt><a href="#load">load(url)</a></dt>
+<dd><p>loads the url in the browser.</p>
+</dd>
 <dt><a href="#wait">wait(selector)</a></dt>
-<dd><p>Accepts selector to wait for the element to appear on the screen and scroll the page to that element in the screen.</p>
+<dd><p>Accepts selector to wait for the element to appear in the DOM and scroll the page to that element in the screen.</p>
 </dd>
 <dt><a href="#click">click(selector, [index])</a></dt>
-<dd><p>If there is multiple elememts with the same Selector it will choose based on the index.</p>
+<dd><p>clicks the selector specified and if there are multiple elememts with the same selector it will choose based on the index. Note that it waits until selector appears in the DOM.</p>
 </dd>
 <dt><a href="#setValue">setValue(selector, [index], [value])</a></dt>
 <dd><p>Set Value in any selector</p>
@@ -18,10 +21,21 @@
 </dd>
 </dl>
 
+<a name="load"></a>
+
+## load(url)
+loads the url in the browser.
+
+**Kind**: global function  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| url | <code>string</code> | The url to navigate to. |
+
 <a name="wait"></a>
 
 ## wait(selector)
-Accepts selector to wait for the element to appear on the screen and scroll the page to that element in the screen.
+Accepts selector to wait for the element to appear in the DOM and scroll the page to that element in the screen.
 
 **Kind**: global function  
 
@@ -32,7 +46,7 @@ Accepts selector to wait for the element to appear on the screen and scroll the 
 <a name="click"></a>
 
 ## click(selector, [index])
-If there is multiple elememts with the same Selector it will choose based on the index.
+clicks the selector specified and if there are multiple elememts with the same selector it will choose based on the index. Note that it waits until selector appears in the DOM.
 
 **Kind**: global function  
 
