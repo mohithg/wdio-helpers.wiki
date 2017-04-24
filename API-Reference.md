@@ -19,6 +19,9 @@
 <dt><a href="#findElementFromGroupWithText_new">findElementFromGroupWithText()(groupSelector, textToSearch)</a> ⇒ <code>element</code></dt>
 <dd><p>Finds and returns the element that matches the text from the group of selectors</p>
 </dd>
+<dt><a href="#logConsoleOutput(type)">logConsoleOutput(type)</a> ⇒ <code>array</code></dt>
+<dd><p>Returns the console errors from browser</p>
+</dd>
 </dl>
 
 <a name="load"></a>
@@ -92,3 +95,15 @@ Finds and returns the element that matches the text from the group of selectors
 | --- | --- | --- |
 | groupSelector | <code>string</code> | The groupSelector element. |
 | textToSearch | <code>string</code> | Enter the text to search in elements |
+
+<a name="logConsoleOutput(type)"></a>
+
+## logConsoleOutput(type) ⇒ <code>array</code>
+Returns the console errors from browser
+
+**Kind**: global function  
+**Returns**: <code>array</code> - array - Returns the console errors from browser  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| type | <code>string</code> | Type can be INFO, WARNING, SEVERE. If no type is provided, all messages are returned. |
